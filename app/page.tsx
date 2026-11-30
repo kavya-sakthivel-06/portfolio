@@ -1,0 +1,27 @@
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import About from "@/components/About";
+import ProjectSection from "@/components/ProjectSection";
+import ResearchSection from "@/components/ResearchSection";
+import ExperienceTimeline from "@/components/ExperienceTimeline";
+import SkillsSection from "@/components/SkillsSection";
+import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
+
+export default function Page() {
+  return (
+    <>
+      <Navbar />
+      <main id="main">
+        <Hero />
+        <About />
+        <ProjectSection />
+        <ResearchSection />
+        <ExperienceTimeline />
+        <SkillsSection />
+        <ContactSection />
+      </main>
+      <Footer />
+    </>
+  );
+}
