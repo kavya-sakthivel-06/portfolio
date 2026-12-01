@@ -1,12 +1,3 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
-  output: 'export',
-  basePath: '/portfolio',
-  trailingSlash: true,
-
-  images: {
-    unoptimized: true,
-  },
-};
-
+const nextConfig = { reactStrictMode: true };
 export default nextConfig;
