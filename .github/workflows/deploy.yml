@@ -25,7 +25,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
 
       - name: Install dependencies
@@ -33,6 +33,15 @@ jobs:
 
       - name: Build website
         run: npm run build
+
+      - name: Check export folder
+        run: |
+          echo "Current directory:"
+          pwd
+          echo "Project files:"
+          ls -la
+          echo "Export folder:"
+          ls -la out
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
