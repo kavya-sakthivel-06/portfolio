@@ -15,6 +15,11 @@ export default function ExperienceTimeline() {
                 <h3 className="font-serif text-lg">{e.role}</h3>
                 <p className="text-base text-wine">{e.org}</p>
                 <p className="mt-2 max-w-2xl text-base">{e.summary}</p>
+                <ul className="mt-3 max-w-2xl space-y-2 text-base">
+                  {e.points.map((pt) => (
+                    <li key={pt} className="border-l-2 border-blush pl-3">{pt}</li>
+                  ))}
+                </ul>
               </div>
             </li>
           ))}

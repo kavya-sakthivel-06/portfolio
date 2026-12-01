@@ -1,4 +1,4 @@
-import { ArrowDown, Download, MapPin } from "lucide-react";
+import { ArrowDown, Mail, MapPin } from "lucide-react";
 import { siteConfig } from "@/lib/config";
 import SocialLinks from "./SocialLinks";
 import HeroArt from "./HeroArt";
@@ -11,17 +11,23 @@ export default function Hero() {
           <p className="label mb-4 flex items-center gap-2">
             <MapPin size={14} aria-hidden /> {siteConfig.location}
           </p>
-          <h1 className="text-6xl text-ink">hi, i&rsquo;m kavya.</h1>
+          <h1 className="text-6xl text-ink">Kavya Sakthivel</h1>
+          <p className="mt-4 font-serif text-lg text-wine">Software Engineering · Data · Machine Learning</p>
           <p className="mt-6 max-w-xl font-serif text-lg text-ink">
-            Software engineer building thoughtful applications at the intersection of AI, data, and real-world problems.
+            I&rsquo;m a Computer Science student at VIT Chennai, building software around data, machine learning, and
+            real-world problems.
           </p>
           <p className="mt-4 max-w-xl text-base text-ink/75">
-            I&rsquo;m a Computer Science and Business Analytics student at VIT Chennai, exploring software engineering,
-            machine learning, NLP, and data-driven products.
+            I work mainly with Python, JavaScript, SQL, and ML/NLP tools, from full-stack applications and
+            recommendation systems to BERT experiments and security-focused browser extensions.
+          </p>
+          <p className="mt-4 max-w-xl text-base text-ink/75">
+            <span className="label mr-2">Currently</span>
+            learning, building, and getting better at software engineering.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#work" className="btn-solid"><ArrowDown size={18} aria-hidden /> View Projects</a>
-            <a href={siteConfig.resumePath} download className="btn-line"><Download size={18} aria-hidden /> Download Resume</a>
+            <a href="#work" className="btn-solid"><ArrowDown size={18} aria-hidden /> View my work</a>
+            <a href="#contact" className="btn-line"><Mail size={18} aria-hidden /> Get in touch</a>
           </div>
           <div className="mt-8"><SocialLinks /></div>
         </div>

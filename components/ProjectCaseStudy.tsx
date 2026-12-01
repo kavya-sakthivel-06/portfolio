@@ -32,7 +32,9 @@ export default function ProjectCaseStudy({ project: p }: { project: Project }) {
       <p className="label">{p.category} · {p.status}</p>
       <h3 className="mt-2 text-3xl">{p.title}</h3>
       <p className="font-serif text-lg text-wine">{p.subtitle}</p>
-      <p className="mt-3 text-base">{p.outcome}</p>
+      <div className="mt-3 space-y-3 text-base">
+        {p.summary.map((t) => <p key={t}>{t}</p>)}
+      </div>
       <ul className="mt-4 flex flex-wrap gap-2" aria-label="Technology stack">
         {p.stack.map((s) => <li key={s} className="chip">{s}</li>)}
       </ul>
@@ -41,11 +43,8 @@ export default function ProjectCaseStudy({ project: p }: { project: Project }) {
 
   const details = (
     <div className="space-y-6">
-      <Block title="The problem" text={p.problem} />
-      <Block title="My role" text={p.role} />
-      <Block title="Key technical decisions" items={p.decisions} />
-      <Block title="Implementation" items={p.implementation} />
-      <Block title="Evidence" items={p.evidence} />
+      <Block title="What I built" items={p.built} />
+      {p.aside && <p className="text-base text-ink/75">{p.aside}</p>}
       {(p.github || p.demo) && (
         <div className="flex flex-wrap gap-5 text-base">
           {p.github && (

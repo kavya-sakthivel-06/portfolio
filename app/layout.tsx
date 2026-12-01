@@ -7,14 +7,14 @@ const serif = Fraunces({ subsets: ["latin"], style: ["normal", "italic"], variab
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
 
 const description =
-  "Kavya Sakthivel is a Computer Science and Business Analytics student at VIT Chennai building software at the intersection of AI, data and real-world problems.";
+  "Kavya Sakthivel is a Computer Science student at VIT Chennai building software around data, machine learning, and real-world problems.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
-  title: "Kavya Sakthivel | Software Engineer · AI & Data",
+  title: "Kavya Sakthivel | Software Engineering · Data · Machine Learning",
   description,
   openGraph: {
-    title: "Kavya Sakthivel | Software Engineer · AI & Data",
+    title: "Kavya Sakthivel | Software Engineering · Data · Machine Learning",
     description,
     type: "website",
     url: "/",

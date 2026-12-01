@@ -17,11 +17,14 @@ export default function ResearchSection() {
     <section id="research" className="rule bg-paper2/50 py-20">
       <Reveal className="wrap">
         <h2 className="text-3xl">Research</h2>
-        <p className="note mt-2 -rotate-1">research notes</p>
+        <p className="note mt-2 -rotate-1">NIT Trichy</p>
         <div className="grid12 mt-10 gap-y-10">
           <div className="col-span-4 md:col-span-6">
             <h3 className="font-serif text-lg">{r.title}</h3>
-            <dl className="mt-4">
+            <div className="mt-3 space-y-3 text-base">
+              {r.intro.map((t) => <p key={t}>{t}</p>)}
+            </div>
+            <dl className="mt-6">
               <Row k="Role" v={r.role} />
               <Row k="Institution" v={r.institution} />
               <Row k="Supervisor" v={r.supervisor} />
@@ -38,9 +41,13 @@ export default function ResearchSection() {
             )}
           </div>
           <div className="col-span-4 md:col-span-6">
-            <h4 className="label mb-3">Key findings</h4>
+            <h4 className="label mb-3">What came out of it</h4>
             <ul className="space-y-3 text-base">
               {r.findings.map((f) => <li key={f} className="border-l-2 border-wine pl-3">{f}</li>)}
+            </ul>
+            <h4 className="label mb-3 mt-8">What I worked with</h4>
+            <ul className="flex flex-wrap gap-2" aria-label="Tools used">
+              {r.worked.map((w) => <li key={w} className="chip">{w}</li>)}
             </ul>
           </div>
         </div>

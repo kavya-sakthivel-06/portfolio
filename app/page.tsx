@@ -5,6 +5,7 @@ import ProjectSection from "@/components/ProjectSection";
 import ResearchSection from "@/components/ResearchSection";
 import ExperienceTimeline from "@/components/ExperienceTimeline";
 import SkillsSection from "@/components/SkillsSection";
+import EducationSection from "@/components/EducationSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import CursorGlow from "@/components/CursorGlow";
@@ -21,6 +22,7 @@ export default function Page() {
         <ResearchSection />
         <ExperienceTimeline />
         <SkillsSection />
+        <EducationSection />
         <ContactSection />
       </main>
       <Footer />

@@ -4,15 +4,12 @@ export type Project = {
   id: "eater" | "finsight" | "echosafe";
   title: string;
   subtitle: string;
-  outcome: string;
   category: string;
   status: string;
   stack: string[];
-  problem: string;
-  role: string; // CONFIRM these roles match your actual contribution
-  decisions: string[];
-  implementation: string[];
-  evidence: string[];
+  summary: string[]; // short paragraphs under the title
+  built: string[]; // "What I built" bullets
+  aside?: string; // optional extra sentence below the bullets
   github: string;
   demo: string;
   layout: "left" | "right" | "wide";
@@ -23,29 +20,21 @@ export const projects: Project[] = [
     id: "eater",
     title: "EATER",
     subtitle: "VIT Chennai Canteen Analytics Platform",
-    outcome:
-      "Turns everyday canteen choices into clear nutrition and spending insight for students.",
     category: "Full-stack analytics",
     status: "Full-stack application",
-    stack: ["Next.js", "React", "JavaScript", "SQLite", "NLP", "Machine Learning"],
-    problem:
-      "Students pick meals and spend money at the canteen every day without seeing how those choices add up in nutrition or budget. EATER makes those patterns visible and suggests better options.",
-    role: "Full-stack developer: product design, data model, analytics and ML features.",
-    decisions: [
-      "Cosine similarity for food recommendations, so suggestions can be explained by comparing food profiles.",
-      "Linear regression for spending prediction, chosen as a simple, interpretable baseline.",
-      "Keyword-based intent matching for the natural-language query box, kept deliberately lightweight.",
-      "SQLite for a self-contained data layer that is easy to run locally.",
+    stack: ["Next.js", "React", "JavaScript", "SQLite", "Python", "NLP", "Machine Learning"],
+    summary: [
+      "A full-stack platform for exploring campus food, nutrition, eating patterns, and spending.",
+      "I built EATER around food and transaction data, combining a canteen catalogue with user food logs to generate recommendations and spending insights.",
     ],
-    implementation: [
-      "Food catalogue and nutrition data management, with per-user food logs.",
-      "Recommendation engine plus adaptive recommendations that respond to logged behaviour.",
-      "Spending prediction, anomaly detection for unusual spending, and budget optimization.",
-      "Eating-pattern analytics and a natural-language query interface.",
-    ],
-    evidence: [
-      "All listed features are implemented in the application.",
-      "No usage numbers or accuracy figures are claimed: it has not been evaluated with real users.",
+    built: [
+      "A Next.js + React application with REST API routes and SQLite",
+      "Cosine-similarity recommendations for finding similar food options",
+      "Linear regression for spending prediction",
+      "Anomaly detection for unusual spending patterns",
+      "Budget optimisation and adaptive recommendations",
+      "Eating-pattern analytics from food and transaction data",
+      "A natural-language query interface using keyword-based intent matching",
     ],
     github: process.env.NEXT_PUBLIC_EATER_GITHUB || "",
     demo: process.env.NEXT_PUBLIC_EATER_DEMO || "",
@@ -55,27 +44,21 @@ export const projects: Project[] = [
     id: "finsight",
     title: "FinSight AI",
     subtitle: "Credit Risk Analysis & Decision Intelligence",
-    outcome:
-      "An exploration of responsible, interpretable machine learning for loan decisions.",
-    category: "Responsible ML",
+    category: "Machine learning",
     status: "Interactive platform",
-    stack: ["Python", "Machine Learning", "Streamlit", "Data Analytics"],
-    problem:
-      "A loan default score alone does not tell a decision-maker why an applicant is risky, whether the model treats groups fairly, or when it has stopped being reliable. FinSight AI puts those questions next to the prediction.",
-    role: "Developer: modelling, analysis modules and the Streamlit interface.",
-    decisions: [
-      "Pair every prediction with explainability and counterfactual analysis, not just a score.",
-      "Treat fairness testing and drift monitoring as first-class features.",
-      "Streamlit for fast, interactive exploration by analysts.",
+    stack: ["Python", "Scikit-learn", "Streamlit", "Pandas", "Machine Learning", "Data Analytics"],
+    summary: [
+      "A machine-learning platform for analysing loan default risk and exploring how model-driven decisions can be evaluated and challenged.",
+      "The project goes beyond a simple risk prediction by adding tools for understanding model behaviour and testing how decisions change under different conditions.",
     ],
-    implementation: [
-      "Loan default prediction with model evaluation and applicant risk assessment.",
-      "Explainability and counterfactual analysis.",
-      "Fairness testing, policy simulation and model drift monitoring.",
-    ],
-    evidence: [
-      "The platform covers prediction, explanation, fairness, policy and drift in one interface.",
-      "Model accuracy, dataset size and business impact are intentionally not quoted.",
+    built: [
+      "Loan default prediction and applicant risk assessment",
+      "Model evaluation and explainability",
+      "Counterfactual analysis for exploring alternative outcomes",
+      "Fairness testing",
+      "Policy simulation",
+      "Model drift monitoring",
+      "Interactive analysis using Streamlit",
     ],
     github: process.env.NEXT_PUBLIC_FINSIGHT_GITHUB || "",
     demo: process.env.NEXT_PUBLIC_FINSIGHT_DEMO || "",
@@ -85,29 +68,24 @@ export const projects: Project[] = [
     id: "echosafe",
     title: "EchoSafe",
     subtitle: "Harassment Evidence Security Tool",
-    outcome:
-      "A Chrome extension prototype that captures digital evidence and proves it has not been altered.",
-    category: "Security engineering",
+    category: "Security",
     status: "Hackathon prototype (8 hours)",
-    stack: ["Chrome Extension MV3", "JavaScript", "Web Crypto API", "SHA-256", "IPFS", "Pinata"],
-    problem:
-      "Screenshots of online harassment are easy to dispute or alter. EchoSafe captures evidence in one click, records context, and makes later tampering detectable.",
-    role: "Developer of the working prototype during an 8-hour hackathon.",
-    decisions: [
-      "Hash every capture with SHA-256 so any later change breaks verification.",
-      "Store evidence on IPFS through Pinata rather than only in the browser.",
-      "Record eight forensic metadata fields alongside each capture.",
+    stack: ["JavaScript", "Chrome Extension MV3", "Web Crypto API", "SHA-256", "IPFS", "Pinata"],
+    summary: [
+      "A Chrome extension prototype for capturing online-harassment evidence and checking whether captured files have been altered.",
+      "Built during an 8-hour hackathon, the extension captures screenshots and screen recordings and attaches forensic metadata to each capture before generating a tamper-evident record.",
     ],
-    implementation: [
-      "One-click screenshot and screen-recording capture, with URL, SSL status, GPS, timestamp and device information.",
-      "Case management dashboard with a searchable evidence table and integrity verification.",
-      "One-click forensic PDF export.",
-      "Resolved three critical Manifest V3 constraints involving Content Security Policy violations and service worker limitations.",
+    built: [
+      "One-click screenshot and screen-recording capture",
+      "8 metadata fields including URL, SSL status, GPS, timestamp, and device information",
+      "SHA-256 hashing with the Web Crypto API",
+      "Tamper detection for captured evidence",
+      "IPFS storage through Pinata",
+      "Searchable evidence management dashboard",
+      "Integrity verification",
+      "One-click forensic PDF export",
     ],
-    evidence: [
-      "Integrity verification detected 100% of post-capture tampering in the tested prototype.",
-      "This is a prototype: not a certified forensic platform or legally validated evidence system.",
-    ],
+    aside: "I also had to work around three Chrome MV3 constraints involving CSP and service-worker limitations.",
     github: process.env.NEXT_PUBLIC_ECHOSAFE_GITHUB || "",
     demo: process.env.NEXT_PUBLIC_ECHOSAFE_DEMO || "",
     layout: "wide",
@@ -117,19 +95,22 @@ export const projects: Project[] = [
 export const research = {
   title: "Analysis and Implementation of BERT",
   role: "Research Intern, NLP & Machine Learning",
-  institution: "National Institute of Technology Tiruchirappalli",
+  institution: "NIT Trichy",
   supervisor: "Dr. M. Punniyamoorthy, Professor (HAG)",
   period: "May 2026 – June 2026",
   dataset: "IMDb movie reviews (binary sentiment classification)",
-  embeddings: ["CLS token", "Mean pooling", "Max pooling"],
+  intro: [
+    "During my internship at NIT Trichy, I worked on an NLP pipeline for binary sentiment classification using the IMDb movie review dataset.",
+    "I compared three ways of extracting embeddings from BERT (CLS token, mean pooling, and max pooling) and combined them with PCA and Factor Analysis before evaluating classical machine-learning classifiers.",
+  ],
+  embeddings: ["CLS", "Mean pooling", "Max pooling"],
   reduction: ["PCA", "Factor Analysis"],
   classifiers: ["Logistic Regression", "SVM", "Random Forest"],
   findings: [
-    "Built an end-to-end binary sentiment classification pipeline on BERT embeddings.",
-    "Compared six embedding and dimensionality-reduction configurations across three classifiers.",
-    "Wrote a thesis report covering the Transformer architecture, BERT, attention mechanisms and the mathematics of backpropagation.",
-    "Final performance figures are intentionally not quoted on this page.",
+    "A comparative analysis across six embedding-reduction configurations.",
+    "A thesis report covering BERT, Transformer architecture, attention mechanisms, and the mathematical foundations behind backpropagation.",
   ],
+  worked: ["BERT", "HuggingFace", "Python", "Scikit-learn", "PCA", "Factor Analysis", "NLP"],
   pipeline: [
     "IMDb Reviews",
     "BERT Embeddings",
@@ -142,38 +123,62 @@ export const research = {
 
 export const experience = [
   {
-    role: "Research Intern, NLP & Machine Learning",
-    org: "NIT Trichy",
-    period: "May – Jun 2026",
-    summary:
-      "Designed and benchmarked a BERT-based sentiment classification pipeline under Dr. M. Punniyamoorthy, and documented the theory in a thesis report.",
-  },
-  {
     role: "Student Coordinator, Finance & Budgetary",
-    org: "Vibrance'26",
-    period: "2026",
-    summary: "Coordinated finance and budgetary work for the Vibrance'26 student event.",
+    org: "Vibrance'26 · VIT Chennai",
+    period: "2025 – 2026",
+    summary: "Worked on finance and budget coordination for a university fest with 20,000+ participants.",
+    points: [
+      "Managed and tracked budgets across sports tournaments and ProShows",
+      "Compiled financial data into structured stakeholder reports using Excel and Python",
+      "Used financial modelling to forecast and control costs",
+      "Coordinated with multiple teams on resource allocation and expenditure tracking",
+      "Presented budget summaries to leadership under tight event timelines",
+    ],
   },
   {
     role: "Finance Volunteer",
-    org: "TechnoVIT 2025",
+    org: "TechnoVIT 2025 · VIT Chennai",
     period: "2025",
-    summary: "Supported finance operations for TechnoVIT 2025.",
+    summary: "Supported financial planning and expense tracking for a 20,000+ participant technical fest.",
+    points: [
+      "Prepared structured financial summaries",
+      "Assisted with resource allocation across teams",
+      "Coordinated with multiple groups to maintain accurate expenditure records",
+      "Supported financial reporting during the event",
+    ],
   },
 ];
 
-export const skills = [
-  { label: "Programming", items: ["Python", "R", "JavaScript", "SQL", "HTML", "CSS"] },
-  {
-    label: "Machine Learning & NLP",
-    items: ["BERT", "HuggingFace Transformers", "Scikit-learn", "Logistic Regression", "SVM", "Random Forest", "PCA", "Factor Analysis"],
-  },
-  {
-    label: "Data & Analytics",
-    items: ["Pandas", "Plotly", "Streamlit", "Excel", "Descriptive Analytics"],
-  },
-  {
-    label: "Development & Tools",
-    items: ["Next.js", "React", "Git", "GitHub", "SQLite", "REST APIs", "Web Crypto API", "IPFS", "Pinata"],
-  },
+export const now = [
+  { k: "Learning", v: "Data Structures & Algorithms, software engineering" },
+  { k: "Building", v: "Full-stack and ML projects" },
+  { k: "Working with", v: "Python · JavaScript · SQL" },
+  { k: "Based in", v: "Chennai, India" },
+  { k: "Looking for", v: "Opportunities to work on software, AI, and data problems" },
 ];
+
+export const skills = [
+  { label: "Build", items: ["Python", "JavaScript", "SQL", "HTML/CSS", "React", "Next.js"] },
+  {
+    label: "Data & ML",
+    items: ["Pandas", "Scikit-learn", "Streamlit", "Plotly", "BERT", "HuggingFace", "PCA", "Factor Analysis"],
+  },
+  {
+    label: "Systems & Tools",
+    items: ["REST APIs", "SQLite", "Git/GitHub", "VS Code", "Jupyter", "Web Crypto API", "IPFS/Pinata"],
+  },
+  { label: "Currently getting better at", items: ["Data Structures & Algorithms", "Java", "Software Engineering"] },
+];
+
+export const education = {
+  school: "VIT Chennai",
+  degree: "Integrated M.Tech, Business Analytics",
+  status: "Currently pursuing",
+  coursework: [
+    "Data Structures & Algorithms",
+    "Database Management Systems",
+    "Statistics",
+    "Business Analytics",
+    "Financial Analysis",
+  ],
+};
