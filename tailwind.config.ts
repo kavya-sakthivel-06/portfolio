@@ -13,13 +13,13 @@ const config: Config = {
     },
     extend: {
       colors: {
-        paper: "#FFFDFB",
-        paper2: "#F7EFED",
-        ink: "#1F1B18",
-        wine: "#6B1E2E",
-        blush: "#E9D3CD",
-        olive: "#6B705C",
-        rule: "#D8CCB6",
+        paper: "#000000",
+        paper2: "#120D11",
+        ink: "#F5EEF2",
+        wine: "#F472B6",
+        blush: "#4A1D36",
+        olive: "#C9A6B8",
+        rule: "#2E2229",
       },
       fontFamily: {
         serif: ["var(--font-serif)", "Georgia", "serif"],

@@ -1,5 +1,5 @@
 // Honest, original schematic previews (not screenshots). Each project has its own composition.
-const C = { ink: "#1F1B18", wine: "#6B1E2E", blush: "#E9D3CD", olive: "#6B705C", rule: "#D8CCB6", paper: "#F7F1E6", paper2: "#EFE6D6" };
+const C = { ink: "#F5EEF2", wine: "#F472B6", blush: "#4A1D36", olive: "#C9A6B8", rule: "#2E2229", paper: "#000000", paper2: "#120D11" };
 
 function Frame({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -85,9 +85,9 @@ function EchoSafe() {
             {i < 3 && <path d={`M130 42 H150 m-6 -5 l6 5 l-6 5`} stroke={C.ink} fill="none" />}
           </g>
         ))}
-        <rect x="30" y="220" width="580" height="64" fill={C.ink} />
-        <text x="46" y="246" fill={C.paper} fontFamily="ui-monospace, monospace">sha256 e3b0c44298fc1c149afbf4c8996fb924…</text>
-        <text x="46" y="268" fill={C.blush} fontFamily="ui-monospace, monospace">any change after capture produces a different hash</text>
+        <rect x="30" y="220" width="580" height="64" fill={C.blush} stroke={C.wine} strokeWidth=".8" />
+        <text x="46" y="246" fill={C.ink} fontFamily="ui-monospace, monospace">sha256 e3b0c44298fc1c149afbf4c8996fb924…</text>
+        <text x="46" y="268" fill={C.wine} fontFamily="ui-monospace, monospace">any change after capture produces a different hash</text>
         <text x="30" y="320" fill={C.olive}>+ URL, SSL status, GPS, timestamp, device and four more metadata fields</text>
         <text x="30" y="344" fill={C.olive}>+ case dashboard, searchable table, forensic PDF export</text>
       </g>

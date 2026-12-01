@@ -5,7 +5,7 @@ import HeroBackground from "./HeroBackground";
 import StrokeText from "./StrokeText";
 
 const nameProps = {
-  strokeColor: "#B497CF",
+  strokeColor: "#F472B6",
   fillColor: "#FFFFFF",
   strokeStyle: "solid",
   strokeWidth: 1.4,
@@ -31,11 +31,11 @@ export default function Hero() {
         <HeroBackground />
         <h1 className="relative z-10 w-full px-6 md:px-8" aria-label="Kavya Sakthivel">
           {/* Desktop: one line */}
-          <span className="mx-auto hidden w-full max-w-6xl md:block">
+          <span className="mx-auto hidden w-full max-w-3xl md:block">
             <StrokeText text="KAVYA SAKTHIVEL" {...nameProps} />
           </span>
           {/* Mobile: two stacked lines so the name stays large */}
-          <span className="mx-auto flex w-full max-w-md flex-col gap-4 md:hidden">
+          <span className="mx-auto flex w-full max-w-[16rem] flex-col gap-3 md:hidden">
             <StrokeText text="KAVYA" {...nameProps} />
             <StrokeText text="SAKTHIVEL" {...nameProps} />
           </span>
@@ -49,7 +49,7 @@ export default function Hero() {
             <p className="mb-4 flex items-center gap-2 text-xs font-medium text-white/80">
               <MapPin size={14} aria-hidden /> {siteConfig.location}
             </p>
-            <p className="font-serif text-lg text-[#D6C2EC]">Software Engineering · Data · Machine Learning</p>
+            <p className="font-serif text-lg text-wine">Software Engineering · Data · Machine Learning</p>
             <p className="mt-6 max-w-xl font-serif text-lg text-white">
               I&rsquo;m a Computer Science student at VIT Chennai, building software around data, machine learning,
               and real-world problems.
@@ -59,12 +59,12 @@ export default function Hero() {
               recommendation systems to BERT experiments and security-focused browser extensions.
             </p>
             <p className="mt-4 max-w-xl text-base text-white/85">
-              <span className="mr-2 text-xs font-medium text-[#D6C2EC]">Currently</span>
+              <span className="mr-2 text-xs font-medium text-wine">Currently</span>
               learning, building, and getting better at software engineering.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#work" className="btn border-[#B497CF] bg-[#B497CF] text-black hover:border-white hover:bg-white"><ArrowDown size={18} aria-hidden /> View my work</a>
-              <a href="#contact" className="btn border-white/50 text-white hover:border-[#B497CF] hover:text-[#D6C2EC]"><Mail size={18} aria-hidden /> Get in touch</a>
+              <a href="#work" className="btn-solid"><ArrowDown size={18} aria-hidden /> View my work</a>
+              <a href="#contact" className="btn-line"><Mail size={18} aria-hidden /> Get in touch</a>
             </div>
             <div className="mt-8 text-white"><SocialLinks /></div>
           </div>
