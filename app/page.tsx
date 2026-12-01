@@ -7,10 +7,12 @@ import ExperienceTimeline from "@/components/ExperienceTimeline";
 import SkillsSection from "@/components/SkillsSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
+import CursorGlow from "@/components/CursorGlow";
 
 export default function Page() {
   return (
     <>
+      <CursorGlow />
       <Navbar />
       <main id="main">
         <Hero />

@@ -13,8 +13,8 @@ const config: Config = {
     },
     extend: {
       colors: {
-        paper: "#F7F1E6",
-        paper2: "#EFE6D6",
+        paper: "#FFFDFB",
+        paper2: "#F7EFED",
         ink: "#1F1B18",
         wine: "#6B1E2E",
         blush: "#E9D3CD",
