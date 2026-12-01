@@ -111,14 +111,6 @@ export const research = {
     "A thesis report covering BERT, Transformer architecture, attention mechanisms, and the mathematical foundations behind backpropagation.",
   ],
   worked: ["BERT", "HuggingFace", "Python", "Scikit-learn", "PCA", "Factor Analysis", "NLP"],
-  pipeline: [
-    "IMDb Reviews",
-    "BERT Embeddings",
-    "Pooling Strategies",
-    "Dimensionality Reduction",
-    "ML Classifiers",
-    "Comparative Evaluation",
-  ],
 };
 
 export const experience = [

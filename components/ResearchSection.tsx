@@ -51,21 +51,6 @@ export default function ResearchSection() {
             </ul>
           </div>
         </div>
-
-        <figure className="mt-14">
-          <figcaption className="label mb-4">Experiment pipeline</figcaption>
-          <ol className="grid gap-3 md:grid-cols-6">
-            {r.pipeline.map((s, i) => (
-              <li key={s} className="relative rounded-sm border border-ink/30 bg-paper p-4 text-base">
-                <span className="label block">step {i + 1}</span>
-                <span className="font-serif">{s}</span>
-                {i < r.pipeline.length - 1 && (
-                  <span aria-hidden className="absolute -right-3 top-1/2 z-10 hidden -translate-y-1/2 text-wine md:block">›</span>
-                )}
-              </li>
-            ))}
-          </ol>
-        </figure>
       </Reveal>
     </section>
   );
