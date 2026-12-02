@@ -1,4 +1,4 @@
-import { ArrowDown, Mail, MapPin } from "lucide-react";
+import { ArrowDown, Download, Mail, MapPin } from "lucide-react";
 import { siteConfig } from "@/lib/config";
 import SocialLinks from "./SocialLinks";
 import HeroBackground from "./HeroBackground";
@@ -65,6 +65,7 @@ export default function Hero() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#work" className="btn-solid"><ArrowDown size={18} aria-hidden /> View my work</a>
               <a href="#contact" className="btn-line"><Mail size={18} aria-hidden /> Get in touch</a>
+              <a href={siteConfig.resumePath} download="Kavya_Sakthivel_Resume.pdf" className="btn-line"><Download size={18} aria-hidden /> Download resume</a>
             </div>
             <div className="mt-8 text-white"><SocialLinks /></div>
           </div>

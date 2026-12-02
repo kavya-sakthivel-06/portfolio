@@ -21,7 +21,7 @@ export default function ContactSection() {
             {siteConfig.email}
           </a>
           <div className="mt-8 flex flex-wrap items-center gap-6">
-            <a href={siteConfig.resumePath} download className="btn-line"><Download size={18} aria-hidden /> Resume (PDF)</a>
+            <a href={siteConfig.resumePath} download="Kavya_Sakthivel_Resume.pdf" className="btn-line"><Download size={18} aria-hidden /> Resume (PDF)</a>
             <SocialLinks />
           </div>
         </div>

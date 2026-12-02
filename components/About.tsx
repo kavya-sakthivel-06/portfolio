@@ -9,22 +9,26 @@ export default function About() {
           <h2 className="text-3xl">A little about me</h2>
         </div>
         <div className="col-span-4 space-y-4 md:col-span-7 md:col-start-6">
-          <p className="font-serif text-lg">
-            I&rsquo;m studying Integrated M.Tech in Business Analytics at VIT Chennai, with most of my work sitting
-            somewhere between software, data, and machine learning.
+          <p className="font-serif text-lg">Hey, I&rsquo;m Kavya Sakthivel</p>
+          <p>
+            I got into programming because of my degree coursework. Plot twist: I ended up liking it. What I enjoy
+            most is building things that solve small, everyday problems &mdash; especially problems I&rsquo;ve
+            experienced myself.
           </p>
           <p>
-            I&rsquo;ve worked on NLP and BERT during my internship at NIT Trichy, built full-stack applications with
-            Next.js, React, Python, and SQL, and experimented with recommendation systems, predictive analytics, and
-            cryptographic security.
+            One project I&rsquo;m particularly proud of is Eater. It started with a simple question: why did my
+            friends and I feel like our eating habits and spending got so messy after joining college? I wanted to
+            understand our everyday canteen habits better, so I built something around it. That eventually became
+            Eater &mdash; a project that combines food, spending, and data to help students make better decisions.
           </p>
           <p>
-            What I enjoy most is taking a problem from an idea to something that actually works: figuring out the
-            data, building the system, testing what happens, and improving it along the way.
+            Outside academics, you&rsquo;ll find me volunteering, attending networking events, or at the gym.
+            I&rsquo;m currently working on competitive programming and getting better at solving problems one step at
+            a time.
           </p>
           <p>
-            I&rsquo;m currently focusing on becoming a stronger software engineer while continuing to explore machine
-            learning and data-driven applications.
+            I&rsquo;m always open to discussing practical passion projects that might make our lives at least 1%
+            better.
           </p>
         </div>
 
