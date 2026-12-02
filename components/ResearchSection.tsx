@@ -15,7 +15,7 @@ function Row({ k, v }: { k: string; v: string }) {
 export default function ResearchSection() {
   return (
     <section id="research" className="rule bg-paper2/50 py-20">
-      <Reveal className="wrap">
+      <Reveal className="wrap" stagger="h2, .note, .grid12 > div">
         <h2 className="text-3xl">Research</h2>
         <p className="note mt-2 -rotate-1">NIT Trichy</p>
         <div className="grid12 mt-10 gap-y-10">

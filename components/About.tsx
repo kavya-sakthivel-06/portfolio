@@ -4,7 +4,7 @@ import Reveal from "./Reveal";
 export default function About() {
   return (
     <section id="about" className="rule py-20">
-      <Reveal className="wrap grid12 gap-y-10">
+      <Reveal className="wrap grid12 gap-y-10" stagger=":scope > div">
         <div className="col-span-4 md:col-span-4">
           <h2 className="text-3xl">A little about me</h2>
         </div>

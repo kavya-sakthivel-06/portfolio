@@ -3,6 +3,7 @@ import { siteConfig } from "@/lib/config";
 import SocialLinks from "./SocialLinks";
 import HeroBackground from "./HeroBackground";
 import StrokeText from "./StrokeText";
+import IntroMotion from "./IntroMotion";
 
 const nameProps = {
   strokeColor: "#F472B6",
@@ -45,30 +46,30 @@ export default function Hero() {
       {/* Details, directly below the landing screen */}
       <section id="intro" className="bg-black py-20 text-white md:py-24">
         <div className="wrap grid12 items-center gap-y-12">
-          <div className="col-span-4 md:col-span-9">
-            <p className="mb-4 flex items-center gap-2 text-xs font-medium text-white/80">
+          <IntroMotion className="col-span-4 md:col-span-9">
+            <p data-fade className="mb-4 flex items-center gap-2 text-xs font-medium text-white/80">
               <MapPin size={14} aria-hidden /> {siteConfig.location}
             </p>
-            <p className="font-serif text-lg text-wine">Software Engineering · Data · Machine Learning</p>
-            <p className="mt-6 max-w-xl font-serif text-lg text-white">
+            <p data-split className="font-serif text-lg text-wine">Software Engineering · Data · Machine Learning</p>
+            <p data-split className="mt-6 max-w-xl font-serif text-lg text-white">
               I&rsquo;m a Computer Science student at VIT Chennai, building software around data, machine learning,
               and real-world problems.
             </p>
-            <p className="mt-4 max-w-xl text-base text-white/85">
+            <p data-split className="mt-4 max-w-xl text-base text-white/85">
               I work mainly with Python, JavaScript, SQL, and ML/NLP tools, from full-stack applications and
               recommendation systems to BERT experiments and security-focused browser extensions.
             </p>
-            <p className="mt-4 max-w-xl text-base text-white/85">
+            <p data-split className="mt-4 max-w-xl text-base text-white/85">
               <span className="mr-2 text-xs font-medium text-wine">Currently</span>
               learning, building, and getting better at software engineering.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div data-fade className="mt-8 flex flex-wrap gap-3">
               <a href="#work" className="btn-solid"><ArrowDown size={18} aria-hidden /> View my work</a>
               <a href="#contact" className="btn-line"><Mail size={18} aria-hidden /> Get in touch</a>
               <a href={siteConfig.resumePath} download="Kavya_Sakthivel_Resume.pdf" className="btn-line"><Download size={18} aria-hidden /> Download resume</a>
             </div>
-            <div className="mt-8 text-white"><SocialLinks /></div>
-          </div>
+            <div data-fade className="mt-8 text-white"><SocialLinks /></div>
+          </IntroMotion>
         </div>
       </section>
     </>

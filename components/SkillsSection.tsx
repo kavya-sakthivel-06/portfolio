@@ -4,7 +4,7 @@ import Reveal from "./Reveal";
 export default function SkillsSection() {
   return (
     <section id="skills" className="rule py-20">
-      <Reveal className="wrap">
+      <Reveal className="wrap" stagger="h2, dl > div">
         <h2 className="text-3xl">What I work with</h2>
         <dl className="mt-10">
           {skills.map((s) => (

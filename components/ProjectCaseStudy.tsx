@@ -64,7 +64,7 @@ export default function ProjectCaseStudy({ project: p }: { project: Project }) {
 
   if (p.layout === "wide") {
     return (
-      <Reveal>
+      <Reveal stagger="article > div">
         <article className="grid12 gap-y-10" aria-labelledby={`${p.id}-t`}>
           <div className="col-span-4 md:col-span-5 md:col-start-1">{head}</div>
           <div className="col-span-4 md:col-span-7">{preview}</div>
@@ -78,7 +78,7 @@ export default function ProjectCaseStudy({ project: p }: { project: Project }) {
 
   const left = p.layout === "left";
   return (
-    <Reveal>
+    <Reveal stagger="article > div">
       <article className="grid12 gap-y-10" aria-labelledby={`${p.id}-t`}>
         <div className={`col-span-4 md:col-span-7 ${left ? "md:order-1" : "md:order-2 md:col-start-6"}`}>
           {preview}
