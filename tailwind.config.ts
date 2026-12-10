@@ -6,10 +6,15 @@ const config: Config = {
   theme: {
     fontSize: {
       xs: ["0.75rem", { lineHeight: "1.125rem" }],
+      sm: ["0.875rem", { lineHeight: "1.35rem" }],
       base: ["1rem", { lineHeight: "1.65rem" }],
       lg: ["1.25rem", { lineHeight: "1.85rem" }],
+      "2xl": ["1.5rem", { lineHeight: "2rem" }],
       "3xl": ["clamp(1.75rem, 3.2vw, 2.5rem)", { lineHeight: "1.15" }],
+      "4xl": ["clamp(2rem, 4vw, 3rem)", { lineHeight: "1.1" }],
+      "5xl": ["clamp(2.5rem, 5.5vw, 4rem)", { lineHeight: "1.05" }],
       "6xl": ["clamp(2.75rem, 7vw, 5.25rem)", { lineHeight: "1" }],
+      "7xl": ["clamp(3.25rem, 8vw, 6.5rem)", { lineHeight: "1" }],
     },
     extend: {
       colors: {

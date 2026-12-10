@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import StatsStrip from "@/components/StatsStrip";
 import About from "@/components/About";
 import ProjectSection from "@/components/ProjectSection";
 import ResearchSection from "@/components/ResearchSection";
@@ -17,6 +18,7 @@ export default function Page() {
       <Navbar />
       <main id="main">
         <Hero />
+        <StatsStrip />
         <About />
         <ProjectSection />
         <ResearchSection />

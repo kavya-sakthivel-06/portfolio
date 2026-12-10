@@ -81,4 +81,31 @@
     .cursor-layer { display: none; }
   }
 
+
+  /* Projects: stacked by default; pinned horizontal showcase on roomy desktop screens (mirrors HSCROLL_QUERY) */
+  .hscroll-track > * + * { margin-top: 6rem; }
+  .hscroll-progress { display: none; }
+  @media (min-width: 768px) and (min-height: 820px) and (prefers-reduced-motion: no-preference) {
+    .hscroll-viewport { position: relative; height: 100svh; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; }
+    .hscroll-viewport.is-pinned { overflow: hidden; scroll-snap-type: none; }
+    .hscroll-track { display: flex; width: max-content; height: 100%; will-change: transform; }
+    .hscroll-track > * + * { margin-top: 0; }
+    .hscroll-panel { display: flex; align-items: center; flex: none; width: 100vw; height: 100%; padding: 5.25rem 0 2.5rem; scroll-snap-align: start; }
+    .hscroll-progress { display: block; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(244,114,182,.18); }
+    .hscroll-progress span { display: block; width: 100%; height: 100%; background: #F472B6; transform: scaleX(0); transform-origin: left; }
+  }
 }
+
+/* ---- Visual graphics ---- */
+.marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.marquee-track { display: flex; width: max-content; animation: marquee 45s linear infinite; }
+.marquee-reverse { animation-direction: reverse; }
+.marquee-outline { color: transparent; -webkit-text-stroke: 1px #F472B6; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
+
+.dot-grid { background-image: radial-gradient(rgba(244,114,182,.22) 1px, transparent 1.5px); background-size: 28px 28px; }
+
+.glow-orb { position: absolute; z-index: 0; top: 8%; width: 560px; height: 560px; max-width: 80vw; border-radius: 9999px; pointer-events: none; background: radial-gradient(circle, rgba(244,114,182,.24), rgba(244,114,182,0) 65%); }
+.glow-orb--right { right: -12%; }
+.glow-orb--left { left: -12%; }

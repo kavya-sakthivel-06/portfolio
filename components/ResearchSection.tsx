@@ -15,11 +15,11 @@ function Row({ k, v }: { k: string; v: string }) {
 export default function ResearchSection() {
   return (
     <section id="research" className="rule bg-paper2/50 py-20">
-      <Reveal className="wrap" stagger="h2, .note, .grid12 > div">
-        <h2 className="text-3xl">Research</h2>
+      <Reveal className="wrap">
+        <h2 className="text-3xl" data-split="words">Research</h2>
         <p className="note mt-2 -rotate-1">NIT Trichy</p>
         <div className="grid12 mt-10 gap-y-10">
-          <div className="col-span-4 md:col-span-6">
+          <div className="col-span-4 md:col-span-6" data-reveal>
             <h3 className="font-serif text-lg">{r.title}</h3>
             <div className="mt-3 space-y-3 text-base">
               {r.intro.map((t) => <p key={t}>{t}</p>)}
@@ -40,7 +40,7 @@ export default function ResearchSection() {
               </a>
             )}
           </div>
-          <div className="col-span-4 md:col-span-6">
+          <div className="col-span-4 md:col-span-6" data-reveal>
             <h4 className="label mb-3">What came out of it</h4>
             <ul className="space-y-3 text-base">
               {r.findings.map((f) => <li key={f} className="border-l-2 border-wine pl-3">{f}</li>)}
